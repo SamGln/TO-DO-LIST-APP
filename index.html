@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My do list App</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <main>
+        <section>
+            <div id="title">
+                <h1><i class="fa-sharp fa-solid fa-circle-check"></i>My Tasks</h1>
+                <h2>Organize your tasks easily</h2>
+                <div id="date">Monday, December 7</div>
+            </div>
+            <div id="counters">
+                <div class="countBox">
+                    <div class="countTitles">Total</div>
+                    <div id="total">0</div>
+                </div>
+                <div class="countBox">
+                    <div class="countTitles">In Progress</div>
+                    <div id="inProgress">0</div>
+                </div>
+                <div class="countBox">
+                    <div class="countTitles">Completed</div>
+                    <div id="completed">0</div>
+                </div>
+            </div>
+
+            <!-- <div id="taskAdd"> -->
+                <form id="taskAdd">
+                <input type="text" name="taskField" id="taskField" placeholder="What do you need to do ?">
+                <button type="submit" id="add">+</button>
+                </form>
+            <!-- </div> -->
+            <!-- <div> -->
+                <div id="formask">
+                <div id="filters">
+                    <button id="all" class="filter">All</button>
+                    <button id="active" class="filter">Active</button>
+                    <button id="finished" class="filter">Completed</button>
+                </div>
+                <div id="noTask">No tasks have been added here yet</div>
+                <div class="line"></div>
+                </div>
+                
+                <div id="content">
+                    <!-- <div class="checkTask"><div class="sep1"><input type="checkbox" name="task" class="task"><label for="task" class="label">We're going to go shopping</label></div><div class="sep2"><i class="fa-solid fa-pen"></i><i class="fa-solid fa-trash"></i></div></div> -->
+                    <!-- <div class="line"></div> -->
+                </div>
+            <!-- </div> -->
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

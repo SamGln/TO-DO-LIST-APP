@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+}
+html, body {
+    background-color: #F0F3F4;
+    min-height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+}
+main {
+    /* background-color: beige; */
+    width: 600px;
+    font-family: 'tahoma';
+}
+section {
+    box-shadow: 0 0 3px #666666;
+    border-radius: 20px;
+    background-color: #ffffff;
+    padding-bottom: 40px;
+}
+#title {
+    background-color: #7347E9;
+    padding: 20px;
+    border-radius: 15px 15px 0 0;
+}
+h1, h2, #date {
+    color: white;
+}
+h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+h2 {
+    font-weight: 100;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+#date {
+    font-weight: normal;
+    font-size: 12px;
+}
+#counters {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+}
+.countTitles {
+    color: #666666;
+    font-size: 18px;
+    text-align: center;
+}
+.countBox {
+    border: 1px #d3d3d3 solid;
+    padding: 20px;
+    width: 24%;
+    border-radius: 5px;
+    text-align: center;
+}
+#total, #inProgress, #completed {
+    color: #666666;
+}
+
+#taskAdd {
+    padding: 0px 20px;
+    display: flex;
+    justify-content: space-between;
+    /* background-color: #e7e7e7;
+    padding: 20px 20px; */
+}
+#taskField {
+    width: 85%;
+    height: 40px;
+    background-color: white;
+    border-radius: 5px;
+    padding: 0 12px;
+    border: 1px #d3d3d3 solid;
+    font-size: 16px;
+}
+#taskField:focus {
+    outline: none;
+}
+#add {
+    background-color: #7347E9;
+    padding: 0 15px;
+    border: 0;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 20px;
+}
+#filters {
+    /* display: flex;
+    justify-content: start; */
+    padding: 15px;
+}
+.filter {
+    border: 0;
+    font-family: inherit;
+    background-color: #ffffff00;
+    cursor: pointer;
+    font-size: 16px;
+    color: #666666;
+}
+.filter:hover {
+    color: #7347E9;
+}
+#all {
+    text-decoration: underline;
+    color: #7347E9;
+}
+.line {
+    border-top: 1px #d3d3d3 solid;
+    margin: 0 20px;
+}
+.fa-trash, .fa-pen {
+    color: #7347E9;
+    cursor: pointer;
+}
+.task {
+    margin-right: 5px;
+    width: 16px;
+}
+.task:checked {
+    accent-color: rgb(0, 150, 0);
+}
+.checkTask {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.label {
+    color: #3f3f3f;
+    font-size: 16px;
+}
+.sep1, .sep2 {
+    display: inline;
+}
+
+label[contentEditable="true"] {
+    padding: 0.4rem;
+    outline: none;
+    background-color: #F0F3F4;
+    border-radius: 5px;
+    box-shadow: 0 0 0 2px #7347E9;
+}
+
+#noTask {
+    padding: 0 20px;
+    color: #7247e9a2;
+    font-size: 16px;
+}
