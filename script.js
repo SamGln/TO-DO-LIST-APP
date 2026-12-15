@@ -23,11 +23,12 @@ function checkEmptyInput(text) {
 function checkLocalStoragePosition(taskAndLine) {
     const label = taskAndLine.querySelector('label');
     const backup = JSON.parse(localStorage.getItem('toDo'));
-    for (let i = 0; i < backup.length; i++) {
-        if (backup[i].name === label.textContent) {
-            return i;
-        }
-    }
+    // for (let i = 0; i < backup.length; i++) {
+    //     if (backup[i].name === label.textContent) {
+    //         return i;
+    //     }
+    // }
+    return backup.findIndex(element => element.name === label.textContent);
 }
 function updateTask(label, localStoragePosition) {
     const updateText = label.textContent;
@@ -37,25 +38,10 @@ function updateTask(label, localStoragePosition) {
 }
 
 function editTask(taskAndLine) {
-    // const label = taskAndLine.querySelector('label');
-    // const checkTask = taskAndLine.querySelector();
-    // const form = document.createElement('form');
-    // const input = document.createElement('input');
-    // input.value = label.textContent;
-    // input.type = "text";
-    // form.append(input);
-
     const localStoragePosition = checkLocalStoragePosition(taskAndLine);
     const label = taskAndLine.querySelector('label');
     label.contentEditable = "true";
     label.focus();
-
-    // label.addEventListener('keyup', () => {
-    //     if (label.textContent.trim().length >= 3) {
-    //         // alert("The number of characters must not exceed 60");
-    //         throw new Error("The number of characters must not exceed 60");
-    //     }
-    // });
 
     label.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') {
@@ -406,12 +392,5 @@ if (localStorage.getItem("toDo") !== null) {
     });
 }
 
-// function changeAppearance(element) {
-//     if (element.check === true) {
-//         label.style.color = "#7247e994"
-//         label.style.textDecoration = "line-through";
-//     }
-// }
-// console.log(trashs);
 
 
