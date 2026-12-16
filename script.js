@@ -222,14 +222,23 @@ function changeAppearance(label, checkbox, check) {
 
 function completedFilters() {
     const backup = JSON.parse(localStorage.getItem('toDo'));
+    if (backup === null) {
+        return [];
+    }
     return backup.filter(element => element.check === true);
 }
 
 function activeFilters() {
     const backup = JSON.parse(localStorage.getItem('toDo'));
+    if (backup === null) {
+        return [];
+    }
     return backup.filter(element => element.check === false);
 }
 function allFilters() {
+    if (localStorage.getItem('toDo') === null) {
+        return [];
+    }
     return JSON.parse(localStorage.getItem('toDo'));
 }
 
@@ -333,6 +342,7 @@ document.addEventListener('click', event => {
 // detect checkbox
 document.addEventListener('change', (event) => {
     const checkbox = event.target.closest('input[type="checkbox"]');
+    if (!checkbox) return;
     const taskAndLine = checkbox.closest('.taskLine');
     changeCheckbox(taskAndLine, checkbox);
 });
